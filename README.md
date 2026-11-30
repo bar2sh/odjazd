@@ -130,7 +130,16 @@ the amber board. No server works them out: `odjazd-core` runs in your browser, c
 to WebAssembly, on a timetable that GitHub Actions builds every night. Yesterday, today
 and tomorrow come in one file of 2–3.5 MB, saved in binary form with
 [rkyv](https://rkyv.org), which a laptop loads in under half a second. The page goes by
-the timetable alone; for live delays, use the command line.
+the timetable alone; for live delays, use the command line or the app on your phone.
+
+## On your phone
+
+[odjazd.waw.pl](https://odjazd.waw.pl) is odjazd as a web app you can install on your
+phone's home screen (a PWA): it finds the poles nearest to you, shows their departures with
+live delays, and tells you which stop to walk to. It runs on `odjazd-core` from this
+repository, served by a small Rust server built with [axum](https://crates.io/crates/axum)
+on a VPS. The timetable is ZTM's, as GTFS, and the vehicle positions come from
+[mkuran.pl](https://mkuran.pl/gtfs/), the same sources the command line uses.
 
 ## How it works
 
